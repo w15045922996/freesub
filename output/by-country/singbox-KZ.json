@@ -6,16 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - xiaohe",
-        "🇻🇳 VN 02 (家宽) - xiaohe"
+        "🇰🇿 KZ 01 - xiaohe",
+        "🇰🇿 KZ 02 - xiaohe",
+        "🇰🇿 KZ 03 - xiaohe",
+        "🇰🇿 KZ 04 - xiaohe",
+        "🇰🇿 KZ 05 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - xiaohe",
-        "🇻🇳 VN 02 (家宽) - xiaohe"
+        "🇰🇿 KZ 01 - xiaohe",
+        "🇰🇿 KZ 02 - xiaohe",
+        "🇰🇿 KZ 03 - xiaohe",
+        "🇰🇿 KZ 04 - xiaohe",
+        "🇰🇿 KZ 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
