@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇺 LU 02 - xiaohe
   type: vmess
   server: 158.173.198.8
@@ -46,7 +46,7 @@ proxies:
   servername: 158.173.198.6
 - name: 🇱🇺 LU 05 - xiaohe
   type: vmess
-  server: 158.173.198.15
+  server: 158.173.198.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,7 +54,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.198.15
+  servername: 158.173.198.6
 proxy-groups:
 - name: PROXIES
   type: select
